@@ -1,4 +1,2 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://ats-business-hub.github.io/bousai-container/sitemap.xml
+Disallow: /

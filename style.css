@@ -343,3 +343,14 @@ details.faq-item[open] summary::after{content:"－"}
   body{padding-bottom:0}
   .mobile-bar{display:none}
 }
+
+/* jp-phrase-start */
+:is(h1,h2,h3,h4,h5,h6){word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+:is(h1,h2,h3,h4,h5,h6) .jpl, :is(h1,h2,h3,h4,h5,h6) .jp{display:inline-block;max-width:100%;vertical-align:baseline;word-break:normal;overflow-wrap:break-word}
+/* jp-phrase-end */
+
+br.mb{display:none}
+@media(max-width:620px){
+ br.mb{display:inline}
+ .desk-sep{display:none}
+}
