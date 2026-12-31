@@ -120,7 +120,7 @@ a:hover{color:#fff}
 
 /* Breadcrumb */
 .breadcrumb{
-  font-size:13px;color:var(--muted);padding:12px 0;
+  font-size:13px;color:var(--muted);padding:12px 18px;
   display:flex;flex-wrap:wrap;gap:6px;align-items:center;
 }
 .breadcrumb a{color:var(--muted);text-decoration:none}
